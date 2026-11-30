@@ -20,7 +20,7 @@ public class ServiceCentre {
         }
     }
 
-    // Search for a vehicle
+    // Look for a vehicle
     public Vehicle findVehicle(String vehicleId) {
 
         for (Vehicle vehicle : vehicles) {
@@ -32,7 +32,7 @@ public class ServiceCentre {
         return null;
     }
 
-    // Start servicing a vehicle
+    // Commence servicing a vehicle
     public void startVehicleService(String vehicleId) {
 
         Vehicle vehicle = findVehicle(vehicleId);
@@ -61,7 +61,7 @@ public class ServiceCentre {
         }
     }
 
-    // Complete vehicle servicing
+    // Finalize vehicle servicing
     public void completeVehicleService(String vehicleId) {
 
         Vehicle vehicle = findVehicle(vehicleId);
@@ -73,7 +73,7 @@ public class ServiceCentre {
         }
     }
 
-    // Display all registered vehicles
+    // Show all registered vehicles
     public void displayAllVehicles() {
 
         System.out.println("\nALL REGISTERED VEHICLES");
@@ -91,7 +91,7 @@ public class ServiceCentre {
         }
     }
 
-    // Display vehicles awaiting service
+    // Show vehicles pending service
     public void displayVehiclesAwaitingService() {
 
         System.out.println("\nVEHICLES AWAITING SERVICE");
