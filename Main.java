@@ -5,7 +5,7 @@
         // Try adding cost after service completion
         centre.addCostToService("V001", 100);
 
-        // Display vehicles awaiting service
+        // Show vehicles pending service
         centre.displayVehiclesAwaitingService();
 
         // Calculate total service revenue
@@ -14,7 +14,7 @@
         System.out.println("Total Revenue: GHC "
                 + centre.calculateTotalServiceRevenue());
 
-        // Display all vehicles again
+        // Show all vehicles again
         centre.displayAllVehicles();
     }
 }
