@@ -57,7 +57,7 @@ public class Vehicle {
         this.vehicleType = vehicleType;
     }
 
-    // Start service
+    // Commence service
     public void startService() {
         serviceCost = 0.0;
         serviceCompleted = false;
@@ -72,7 +72,7 @@ public class Vehicle {
         }
     }
 
-    // Complete service
+    // Finalize service
     public void completeService() {
         if (!serviceCompleted) {
             serviceCompleted = true;
